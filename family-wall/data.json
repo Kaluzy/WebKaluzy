@@ -1,8 +1,8 @@
 {
-  "revision": 49,
+  "revision": 50,
   "priority": "normal",
-  "date": "Thursday • November 26",
-  "updated": "Nov 26, 2026 • school messages reviewed",
+  "date": "Saturday • November 28",
+  "updated": "Nov 28, 2026 • school messages reviewed",
   "abiTonight": [
     "📖 Read 20 minutes; check folder for CogAT family letter"
   ],
@@ -19,24 +19,24 @@
     "⚽ MSI winter indoor waitlisted; MSA Ritchie Park registration unconfirmed"
   ],
   "family": [
-    "🦃 Nov 26–27: Thanksgiving school closure",
     "📋 Dec 11: Federal Impact Aid Survey only if federally connected",
     "➗ Mon Nov 30: Math Curriculum Night, 6:30–7:30 PM; adults only, in person; RSVP",
     "🎨 Tue Dec 1: optional PTA Reflections art submission deadline",
-    "🗣️ Optional MCPS Culture & Climate Survey extended to Sun Nov 29",
+    "🗣️ Optional MCPS Culture & Climate Survey closes Sun Nov 29 (final reminder)",
     "🛡️ December: Farmland Personal Body Safety lessons (family information; no form requested)",
     "🏫 Nov 30: school resumes after Thanksgiving",
     "📋 Nov 30–Dec 10: optional MCPS school consolidation study community sessions (see ParentSquare)",
     "🎁 Dec 18: optional Sparky’s Holiday Giving Project sign-up (ParentSquare)"
   ],
-  "parentAction": "Follow up on conference arrangements privately; review cafeteria balances and RSVP for Math Curriculum Night if attending.",
+  "parentAction": "Optional school survey closes Sunday; review cafeteria balances, follow up on conferences privately, and RSVP for Math Curriculum Night if attending.",
   "status": [
-    "🍎 Lunch: Nov 24 itemized alerts remain latest; Nov 26 generic refill reminder adds no new amount. Payment not confirmed.",
-    "🚌 Transportation: no school Nov 26–27; regular school resumes Nov 30.",
+    "🍎 Lunch: Nov 24 itemized alerts remain latest; Nov 28 generic refill reminder adds no new amount. Payment not confirmed.",
+    "🚌 Transportation: regular school resumes Mon Nov 30; no new disruption reported.",
     "📝 Forms: Abi CogAT letter and report-card envelope to check; past trip permissions remain unconfirmed, October Zoo fee reported paid; Raphi ParentVUE signature unconfirmed."
   ],
   "parentActions": [
     {
+      "0": "Review outstanding cafeteria balances privately and arrange payment or contact cafeteria; no newer itemized alert found.",
       "title": "Do now",
       "items": [
         "Review outstanding cafeteria balances privately and arrange payment or contact cafeteria; Nov 24 alerts unchanged.",
