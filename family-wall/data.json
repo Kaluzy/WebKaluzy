@@ -1,67 +1,62 @@
 {
-  "revision": 50,
+  "revision": 51,
   "priority": "normal",
-  "date": "Saturday • November 28",
-  "updated": "Nov 28, 2026 • school messages reviewed",
+  "date": "Tuesday • December 1",
+  "updated": "Dec 1, 2026 • school messages reviewed; GitHub synced",
   "abiTonight": [
-    "📖 Read 20 minutes; check folder for CogAT family letter"
+    "📖 Read 20 minutes and practice spelling",
+    "➗ Wed Dec 2: Unit 3 Lesson 3, pp. 75–76"
   ],
   "abiNext": [
-    "✏️ Mon Nov 30: new spelling packet; practice one page nightly; return following Monday",
-    "➗ Tue Dec 1: Unit 3 Lesson 2 pp. 73–74; Wed Dec 2 Lesson 3 pp. 75–76",
-    "➗ Thu Dec 3: Lesson 4 pp. 77–78; Fri Dec 4 Lesson 5 pp. 79–80"
+    "➗ Thu Dec 3: Unit 3 Lesson 4, pp. 77–78",
+    "➗ Fri Dec 4: Unit 3 Lesson 5, pp. 79–80",
+    "✏️ Continue weekly spelling practice; return packet next Monday"
   ],
   "raphiTonight": [
-    "📖 Read 20 minutes; check Grade 4 folder for assignments"
+    "📖 Read 20 minutes; check Grade 4 folder for current assignments"
   ],
   "raphiNext": [
-    "📖 Continue daily reading; check Grade 4 homework folder for next week's schedule",
-    "⚽ MSI winter indoor waitlisted; MSA Ritchie Park registration unconfirmed"
+    "📖 Continue daily reading; no new specific math pages verified",
+    "⚽ Winter indoor soccer is waitlisted; other registrations unconfirmed"
   ],
   "family": [
-    "📋 Dec 11: Federal Impact Aid Survey only if federally connected",
-    "➗ Mon Nov 30: Math Curriculum Night, 6:30–7:30 PM; adults only, in person; RSVP",
-    "🎨 Tue Dec 1: optional PTA Reflections art submission deadline",
-    "🗣️ Optional MCPS Culture & Climate Survey closes Sun Nov 29 (final reminder)",
-    "🛡️ December: Farmland Personal Body Safety lessons (family information; no form requested)",
-    "🏫 Nov 30: school resumes after Thanksgiving",
-    "📋 Nov 30–Dec 10: optional MCPS school consolidation study community sessions (see ParentSquare)",
-    "🎁 Dec 18: optional Sparky’s Holiday Giving Project sign-up (ParentSquare)"
+    "🏫 Thu Dec 3: Farmland Entrepreneurship / Market Night, 6:30–7:30 PM (optional)",
+    "🎭 Dec 4–5 and Dec 11–12: optional Tilden school theater performances, 7 PM",
+    "🧥 Sat Dec 5: optional winter coat donation drive deadline",
+    "🗣️ Wed Dec 2, 6–7 PM: optional MCPS school study virtual feedback session; additional sessions through Dec 10",
+    "📋 Fri Dec 11: Federal Impact Aid Survey only if federally connected",
+    "🛡️ December: Personal Body Safety lessons (family information; no form requested)",
+    "🎁 Fri Dec 18: optional Sparky’s Holiday Giving Project signup deadline",
+    "🏕️ Jan 8, 2027: optional Kids After Hours early-bird registration deadline; enrollment unconfirmed"
   ],
-  "parentAction": "Optional school survey closes Sunday; review cafeteria balances, follow up on conferences privately, and RSVP for Math Curriculum Night if attending.",
+  "parentAction": "Review lunch account privately, check current homework folders, and verify unresolved parent paperwork and registrations.",
   "status": [
-    "🍎 Lunch: Nov 24 itemized alerts remain latest; Nov 28 generic refill reminder adds no new amount. Payment not confirmed.",
-    "🚌 Transportation: regular school resumes Mon Nov 30; no new disruption reported.",
-    "📝 Forms: Abi CogAT letter and report-card envelope to check; past trip permissions remain unconfirmed, October Zoo fee reported paid; Raphi ParentVUE signature unconfirmed."
+    "🍎 Lunch: Nov 30 itemized school alerts remain latest; Dec 1 generic refill adds no amount. Payment unconfirmed.",
+    "🚌 Transportation: Dec 1 Green Bus delay reported; bus arrived at school and planned to depart. No later route confirmation.",
+    "📝 Forms: Abi CogAT letter and report-card envelope to check; past trip permissions unverified (Zoo fee reported paid). Raphi ParentVUE signature unverified."
   ],
   "parentActions": [
     {
-      "0": "Review outstanding cafeteria balances privately and arrange payment or contact cafeteria; no newer itemized alert found.",
       "title": "Do now",
       "items": [
-        "Review outstanding cafeteria balances privately and arrange payment or contact cafeteria; Nov 24 alerts unchanged.",
-        "Follow up on parent-teacher conferences through ParentSquare; completion not confirmed.",
-        "Check Abi's folder for the Grade 2 CogAT assessment family letter (shared Nov 20); review attached information if paper copy is missing.",
-        "Return signed report-card envelope to Abi's teacher; check both children's reports in ParentVUE.",
-        "Check first marking-period report cards and K–8 progress reports in ParentVUE; follow up if missing.",
-        "Verify whether Abi attended Nov 17 Strathmore trip; signed permission and fee were not confirmed. Do not mark complete without confirmation.",
-        "RSVP for Nov 30 Math Curriculum Night if attending (6:30–7:30 PM, adults only)."
+        "Review outstanding cafeteria balances privately and arrange payment or contact cafeteria; Nov 30 alerts remain latest itemized amounts.",
+        "Check Abi's current math/spelling homework and Raphi's Grade 4 folder; read 20 minutes daily.",
+        "Review Abi's CogAT family letter and return signed report-card envelope; review both report cards through ParentVUE.",
+        "Follow up on Raphi's past parent-teacher conference through ParentSquare; completion not confirmed.",
+        "Check whether Abi's past Strathmore and Zoo trip permission forms/attendance were completed; Zoo fee was reported paid, but permission remains unverified."
       ]
     },
     {
       "title": "Waiting for confirmation",
       "items": [
-        "Verify remaining conference appointment and Raphi ParentVUE signature.",
-        "Abi October Zoo trip fee paid; signed permission slip/participation not independently verified.",
-        "Raphi MSI Gold Nov 11 evaluation attendance/coach confirmation unverified.",
-        "Farmland after-school soccer availability not confirmed; PTA referred to provider.",
-        "Bethesda winter 5v5 team placement pending; payment unconfirmed, refund promised if not placed.",
+        "Verify Raphi's ParentVUE signature and any remaining conference follow-up.",
+        "Raphi MSI Gold evaluation attendance and coach response unverified; after-school soccer availability not confirmed.",
+        "Bethesda winter 5v5 placement pending; payment unconfirmed, promised refund if not placed.",
         "MSI winter indoor waitlist only; MSA Ritchie Park registration not confirmed.",
+        "SAM clinic payment/enrollment and attendance remain unverified; check provider before attending another session.",
         "Federal Impact Aid survey due Dec 11 only if federally connected.",
-        "SAM clinic Nov 14 session elapsed; payment/enrollment and attendance remain unverified. Confirm status with provider before any future session.",
-        "Optional MCPS Culture & Climate Survey closes Nov 29.",
-        "Optional PTA Reflections art entry by Dec 1.",
-        "Optional holiday giving project sign-up by Dec 18."
+        "Optional Holiday Giving Project signup by Dec 18.",
+        "Optional Kids After Hours 2027 early-bird registration by Jan 8; no enrollment confirmed."
       ]
     }
   ]
