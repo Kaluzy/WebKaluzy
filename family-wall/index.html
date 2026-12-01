@@ -130,18 +130,18 @@
       <article class="kid abi surface">
         <div class="kid-head"><div class="kid-name"><span class="avatar">A</span>Abi</div><div class="badge">2nd Grade</div></div>
         <div id="abiFocusLabel" class="zone-title">Focus now</div><div id="abiTonight"></div>
-        <div class="zone-title">Next school day</div><div id="abiNext"></div>
+        <div class="zone-title">Coming up</div><div id="abiNext"></div>
       </article>
       <article class="kid raphi surface">
         <div class="kid-head"><div class="kid-name"><span class="avatar">R</span>Raphi</div><div class="badge">4th Grade</div></div>
         <div id="raphiFocusLabel" class="zone-title">Focus now</div><div id="raphiTonight"></div>
-        <div class="zone-title">Next school day</div><div id="raphiNext"></div>
+        <div class="zone-title">Coming up</div><div id="raphiNext"></div>
       </article>
     </section>
 
     <section class="row">
       <article class="wide-card surface"><div class="section-title">Coming up</div><div id="family" class="calendar-list"></div></article>
-      <article id="parentCard" class="wide-card parent-action surface"><div class="section-title">Parent action</div><div id="parent" class="big"></div><div class="parent-hint">Only the thing that needs your attention.</div></article>
+      <article id="parentCard" class="wide-card parent-action surface"><div class="section-title">Parent action</div><div id="parent" class="big"></div><div class="parent-hint">Pending items stay listed until confirmed.</div></article>
     </section>
 
     <section class="wide-card surface"><div class="section-title">School status</div><div id="status" class="status-grid"></div></section>
@@ -164,7 +164,18 @@ function taskList(id,items){const el=document.getElementById(id);const arr=(item
 const months={jan:'JAN',january:'JAN',feb:'FEB',february:'FEB',mar:'MAR',march:'MAR',apr:'APR',april:'APR',may:'MAY',jun:'JUN',june:'JUN',jul:'JUL',july:'JUL',aug:'AUG',august:'AUG',sep:'SEP',sept:'SEP',september:'SEP',oct:'OCT',october:'OCT',nov:'NOV',november:'NOV',dec:'DEC',december:'DEC'};
 function dateBadge(text,icon){const re=/\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+(\d{1,2})\b/i;const m=text.match(re);if(m){const key=m[1].toLowerCase().replace('.','');return '<div class="date-tile"><div class="month">'+esc(months[key]||m[1].slice(0,3).toUpperCase())+'</div><div class="day">'+esc(m[2])+'</div></div>'}return '<div class="date-tile icon-only">'+esc(icon||'•')+'</div>'}
 function eventList(items){const el=document.getElementById('family');const arr=(items&&items.length?items:['✅ Nothing new']);el.innerHTML=arr.map(x=>{const m=x.match(/^(\S+)\s+(.*)$/);const icon=m?m[1]:'•';const text=m?m[2]:x;return '<div class="event">'+dateBadge(text,icon)+'<div class="event-text">'+esc(text)+'</div></div>'}).join('')}
-function statusList(items){const labels=['Transportation','Lunch / MySchoolBucks','Forms / Supplies'];const arr=(items&&items.length?items:['No new problem','No new issue','No action']);document.getElementById('status').innerHTML=arr.slice(0,3).map((x,i)=>'<div class="status-pill"><div class="label">'+esc(labels[i]||'Status')+'</div><div class="value"><span class="ok">●</span> '+esc(x.replace(/^\S+\s*/,'').replace(/^[^:]+:\s*/,''))+'</div></div>').join('')}
+function statusList(items){
+  const arr=(Array.isArray(items)&&items.length?items:['Transportation: No new information','Lunch: Check privately','Forms: No new information']);
+  const labels={'transportation':'Transportation','lunch':'Lunch / MySchoolBucks','forms':'Forms / Supplies'};
+  document.getElementById('status').innerHTML=arr.slice(0,3).map((x,i)=>{
+    const clean=String(x).replace(/^[^\\w\\d]+\\s*/,'');
+    const m=clean.match(/^([^:]+):\\s*(.*)$/);
+    const raw=m?m[1].toLowerCase().trim():'';
+    const label=labels[raw]||['Transportation','Lunch / MySchoolBucks','Forms / Supplies'][i]||'Status';
+    const value=m?m[2]:clean;
+    return '<div class="status-pill"><div class="label">'+esc(label)+'</div><div class="value">'+esc(value)+'</div></div>';
+  }).join('');
+}
 function tick(){const n=new Date();const hour=n.getHours();const greeting=hour<12?'Good morning':hour<17?'Good afternoon':'Good evening';const focus=hour<12?'Today':hour<17?'This afternoon':'Tonight';document.getElementById('greeting').textContent=greeting+', family';document.getElementById('abiFocusLabel').textContent=focus;document.getElementById('raphiFocusLabel').textContent=focus;document.getElementById('clock').textContent=n.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});document.getElementById('date').textContent=n.toLocaleDateString([],{weekday:'long',month:'long',day:'numeric'});}setInterval(tick,1000);tick();
 const PAGE_STARTED=Date.now();
 let retryTimer=null;
