@@ -1,8 +1,8 @@
 {
-  "revision": 51,
+  "revision": 52,
   "priority": "normal",
   "date": "Tuesday • December 1",
-  "updated": "Dec 1, 2026 • school messages reviewed; GitHub synced",
+  "updated": "Dec 1, 2026 • maintenance and school-data sync",
   "abiTonight": [
     "📖 Read 20 minutes and practice spelling",
     "➗ Wed Dec 2: Unit 3 Lesson 3, pp. 75–76"
@@ -20,43 +20,37 @@
     "⚽ Winter indoor soccer is waitlisted; other registrations unconfirmed"
   ],
   "family": [
-    "🏫 Thu Dec 3: Farmland Entrepreneurship / Market Night, 6:30–7:30 PM (optional)",
-    "🎭 Dec 4–5 and Dec 11–12: optional Tilden school theater performances, 7 PM",
-    "🧥 Sat Dec 5: optional winter coat donation drive deadline",
-    "🗣️ Wed Dec 2, 6–7 PM: optional MCPS school study virtual feedback session; additional sessions through Dec 10",
+    "🗣️ Wed Dec 2, 6–7 PM: optional MCPS school study virtual session; additional sessions through Dec 10",
+    "🏫 Thu Dec 3, 6:30–7:30 PM: Farmland Entrepreneurship / Market Night (optional)",
+    "🎭 Dec 4–5 and Dec 11–12, 7 PM: optional Tilden theater performances",
+    "🧥 Sat Dec 5: optional winter coat donation deadline",
     "📋 Fri Dec 11: Federal Impact Aid Survey only if federally connected",
-    "🛡️ December: Personal Body Safety lessons (family information; no form requested)",
-    "🎁 Fri Dec 18: optional Sparky’s Holiday Giving Project signup deadline",
-    "🏕️ Jan 8, 2027: optional Kids After Hours early-bird registration deadline; enrollment unconfirmed"
+    "🛡️ December: Personal Body Safety lessons (no parent form requested)",
+    "🎁 Fri Dec 18: optional Holiday Giving Project signup deadline",
+    "🏕️ Fri Jan 8, 2027: optional Kids After Hours registration incentive ends; enrollment unconfirmed"
   ],
-  "parentAction": "Review lunch account privately, check current homework folders, and verify unresolved parent paperwork and registrations.",
+  "parentAction": "Review lunch balances, check homework, and confirm remaining forms privately.",
   "status": [
-    "🍎 Lunch: Nov 30 itemized school alerts remain latest; Dec 1 generic refill adds no amount. Payment unconfirmed.",
-    "🚌 Transportation: Dec 1 Green Bus delay reported; bus arrived at school and planned to depart. No later route confirmation.",
-    "📝 Forms: Abi CogAT letter and report-card envelope to check; past trip permissions unverified (Zoo fee reported paid). Raphi ParentVUE signature unverified."
+    "🚌 Transportation: Dec 1 Green Bus delay announced; bus arrived and was preparing to depart. No continuing disruption confirmed.",
+    "🍎 Lunch: Last itemized balances Nov 30; Dec 1 generic reminder adds no amount. Payment unconfirmed.",
+    "📝 Forms: Abi CogAT letter/report-card envelope and past trip permissions unverified (Zoo fee reported paid); Raphi ParentVUE signature unverified."
   ],
   "parentActions": [
     {
-      "title": "Do now",
+      "title": "Priority follow-ups",
       "items": [
-        "Review outstanding cafeteria balances privately and arrange payment or contact cafeteria; Nov 30 alerts remain latest itemized amounts.",
-        "Check Abi's current math/spelling homework and Raphi's Grade 4 folder; read 20 minutes daily.",
-        "Review Abi's CogAT family letter and return signed report-card envelope; review both report cards through ParentVUE.",
-        "Follow up on Raphi's past parent-teacher conference through ParentSquare; completion not confirmed.",
-        "Check whether Abi's past Strathmore and Zoo trip permission forms/attendance were completed; Zoo fee was reported paid, but permission remains unverified."
+        "Review cafeteria balance privately; payment remains unconfirmed.",
+        "Check Abi's math/spelling and Raphi's current homework folder; daily reading.",
+        "Review Abi's CogAT letter and return signed report-card envelope; check both report cards.",
+        "Follow up on Raphi's teacher conference and ParentVUE signature; completion not verified."
       ]
     },
     {
-      "title": "Waiting for confirmation",
+      "title": "Confirm when possible",
       "items": [
-        "Verify Raphi's ParentVUE signature and any remaining conference follow-up.",
-        "Raphi MSI Gold evaluation attendance and coach response unverified; after-school soccer availability not confirmed.",
-        "Bethesda winter 5v5 placement pending; payment unconfirmed, promised refund if not placed.",
-        "MSI winter indoor waitlist only; MSA Ritchie Park registration not confirmed.",
-        "SAM clinic payment/enrollment and attendance remain unverified; check provider before attending another session.",
-        "Federal Impact Aid survey due Dec 11 only if federally connected.",
-        "Optional Holiday Giving Project signup by Dec 18.",
-        "Optional Kids After Hours 2027 early-bird registration by Jan 8; no enrollment confirmed."
+        "Abi's past trip permission and attendance remain unverified; Zoo trip fee reported paid, not proof of signed permission.",
+        "Raphi's soccer statuses: MSI indoor waitlisted, MSA registration unconfirmed, MSI Gold evaluation not verified, Bethesda placement/payment pending, SAM enrollment/payment unconfirmed.",
+        "Dec 11 Federal Impact Aid survey only if federally connected; optional Dec 18 holiday giving and Jan 8 Kids After Hours registration."
       ]
     }
   ]
