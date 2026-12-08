@@ -68,7 +68,7 @@
     .kid-name{display:flex;align-items:center;gap:10px;font-size:31px;font-weight:880;letter-spacing:-.025em}
     .avatar{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:21px;background:rgba(255,255,255,.055);border:1px solid var(--line)}
     .badge{padding:6px 10px;border-radius:999px;font-size:11px;font-weight:850;background:rgba(255,255,255,.055);color:var(--muted);border:1px solid var(--line)}
-    .zone-title{margin:13px 0 3px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--quiet);font-weight:900}
+    .grade-link{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#f0d5f6;background:rgba(217,166,232,.14);border-color:rgba(217,166,232,.4);min-height:38px;padding:9px 13px;position:relative;z-index:2;touch-action:manipulation;transition:background .18s ease,transform .18s ease}\n    .grade-link:hover{background:rgba(217,166,232,.25);transform:translateY(-1px)}.grade-link:focus-visible{outline:3px solid var(--warm);outline-offset:3px}\n    .zone-title{margin:13px 0 3px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--quiet);font-weight:900}
     .task{display:flex;gap:11px;align-items:flex-start;padding:9px 0;border-top:1px solid rgba(255,255,255,.055);font-size:19px;line-height:1.28;font-weight:680}
     .task:first-child{border-top:0}
     .dot{width:8px;height:8px;border-radius:50%;margin-top:8px;flex:0 0 auto;box-shadow:0 0 0 4px rgba(255,255,255,.025)}
@@ -128,7 +128,7 @@
   <main>
     <section class="kids">
       <article class="kid abi surface">
-        <div class="kid-head"><div class="kid-name"><span class="avatar">A</span>Abi</div><div class="badge">2nd Grade</div></div>
+        <div class="kid-head"><div class="kid-name"><span class="avatar">A</span>Abi</div><a class="badge grade-link" href="./abi-learning.html" target="_blank" rel="noopener noreferrer" aria-label="Open Abi\u2019s Grade 2 learning packets in a new tab">2nd Grade <span aria-hidden="true">↗</span></a></div>
         <div id="abiFocusLabel" class="zone-title">Focus now</div><div id="abiTonight"></div>
         <div class="zone-title">Coming up</div><div id="abiNext"></div>
       </article>
