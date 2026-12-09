@@ -1,31 +1,29 @@
 {
-  "revision": 59,
+  "revision": 60,
   "priority": "important",
-  "date": "Tuesday • December 8",
-  "updated": "Dec 8, 2026 • school messages reviewed",
+  "date": "Wednesday • December 9",
+  "updated": "Dec 9, 2026 • school messages reviewed",
   "abiTonight": [
-    "📖 Read 20 minutes; practice previous spelling words",
-    "➗ Today's quiz: review only; no new math pages assigned tonight",
-    "🎒 Sleep well for remaining CogAT testing"
+    "📖 Read 20 minutes; practice spelling",
+    "➗ Lesson 7, pp. 83–84",
+    "🎒 Tomorrow: math assessment and spelling test; get enough sleep"
   ],
   "abiNext": [
-    "➗ Wed Dec 9: Lesson 7, pp. 83–84",
     "✏️ Thu Dec 10: spelling test and mCLASS math assessment",
     "📚 Fri Dec 11: no math homework; math pages due Mon Dec 14",
     "➗ Dec 14–18: Lessons 8–12, pp. 85–94, one lesson per day"
   ],
   "raphiTonight": [
     "📖 Read 20 minutes",
-    "➗ Prepare Lesson 6, pp. 87–88, due Wed Dec 9; check today's Lesson 5 completion"
+    "➗ Lesson 7, pp. 89–90, due Thu Dec 10"
   ],
   "raphiNext": [
-    "➗ Thu Dec 10: Lesson 7, pp. 89–90 due",
     "📚 Fri Dec 11: no math homework",
     "➗ Mon Dec 14: Lesson 8, pp. 91–92 due",
     "📖 Daily reading; poetry assessment and math quiz this week"
   ],
   "family": [
-    "🧠 Through Dec 9: Grade 2 CogAT testing; Dec 10 makeup",
+    "🧠 Thu Dec 10: Grade 2 CogAT makeup if needed",
     "➗ Thu Dec 10: Grade 2 math assessment and spelling test",
     "🎨 Thu Dec 10: optional PTA Reflections art entries due",
     "📋 Fri Dec 11: Federal Impact Aid Survey if applicable",
@@ -42,16 +40,16 @@
   ],
   "parentAction": "Review lunch balances, check homework, and confirm remaining forms privately.",
   "status": [
-    "Transportation: No new disruption identified Dec 8.",
-    "Lunch: Dec 8 alerts repeat outstanding balances; review privately.",
+    "Transportation: No new disruption identified Dec 9.",
+    "Lunch: Dec 9 alerts repeat outstanding balances; review privately.",
     "Forms: Grade 2 trip permission and payment due Dec 21; completion unconfirmed."
   ],
   "parentActions": [
     {
       "title": "Priority follow-ups",
       "items": [
-        "Review current and prior-year cafeteria invoices privately; Dec 8 notices request prompt payment.",
-        "Support testing with sleep and breakfast; check both homework folders.",
+        "Review current and prior-year cafeteria invoices privately; Dec 9 notices request prompt payment.",
+        "Support tomorrow's assessments with sleep and breakfast; check both homework folders.",
         "Review Abi's CogAT letter and return signed report-card envelope; check both report cards.",
         "Follow up on Raphi's teacher conference and ParentVUE signature; completion not verified.",
         "Seasonal reminder: follow school illness guidance before returning to class.",
@@ -65,7 +63,8 @@
         "Abi's past trip permission and attendance remain unverified; Zoo trip fee reported paid, not proof of signed permission.",
         "Raphi's soccer statuses: MSI indoor waitlisted, MSA registration unconfirmed, MSI Gold evaluation not verified, Bethesda placement/payment pending, SAM enrollment/payment unconfirmed.",
         "Dec 11 Federal Impact Aid survey only if federally connected; optional Dec 18 holiday giving and Jan 8 Kids After Hours registration.",
-        "Jan 8 trip: bring bag lunch and comfortable shoes; contact teacher if interested in chaperoning (training required)."
+        "Jan 8 trip: bring bag lunch and comfortable shoes; contact teacher if interested in chaperoning (training required).",
+        "Optional winter soccer camps Dec 28–31; enrollment not confirmed."
       ]
     }
   ]
