@@ -1,33 +1,30 @@
 {
-  "revision": 60,
+  "revision": 61,
   "priority": "important",
-  "date": "Wednesday • December 9",
-  "updated": "Dec 9, 2026 • school messages reviewed",
+  "date": "Thursday • December 10",
+  "updated": "Dec 10, 2026 • school messages reviewed",
   "abiTonight": [
-    "📖 Read 20 minutes; practice spelling",
-    "➗ Lesson 7, pp. 83–84",
-    "🎒 Tomorrow: math assessment and spelling test; get enough sleep"
+    "📖 Read 20 minutes",
+    "📚 Check folder and finish any outstanding weekly math pages"
   ],
   "abiNext": [
-    "✏️ Thu Dec 10: spelling test and mCLASS math assessment",
-    "📚 Fri Dec 11: no math homework; math pages due Mon Dec 14",
+    "📚 Fri Dec 11: no scheduled math homework; weekly pages due Mon Dec 14",
     "➗ Dec 14–18: Lessons 8–12, pp. 85–94, one lesson per day"
   ],
   "raphiTonight": [
-    "📖 Read 20 minutes",
-    "➗ Lesson 7, pp. 89–90, due Thu Dec 10"
+    "📖 Read 20 minutes; check homework folder"
   ],
   "raphiNext": [
-    "📚 Fri Dec 11: no math homework",
+    "📚 Fri Dec 11: no scheduled math homework",
     "➗ Mon Dec 14: Lesson 8, pp. 91–92 due",
-    "📖 Daily reading; poetry assessment and math quiz this week"
+    "📖 Daily reading"
   ],
   "family": [
-    "🧠 Thu Dec 10: Grade 2 CogAT makeup if needed",
-    "➗ Thu Dec 10: Grade 2 math assessment and spelling test",
-    "🎨 Thu Dec 10: optional PTA Reflections art entries due",
+    "🗣️ Thu Dec 10: optional MCPS final Round 2 meeting, virtual 6–7 PM or in person 6:30–8:30 PM",
     "📋 Fri Dec 11: Federal Impact Aid Survey if applicable",
     "🎭 Dec 11–12, 7 PM: optional Tilden theater",
+    "📋 Sun Dec 13: optional MCPS school study feedback closes",
+    "📱 Mon Dec 14: update ParentSquare mobile app",
     "🧠 Dec 14–16: Grade 4 CogAT; individual participation unconfirmed",
     "🗣️ Wed Dec 16: MCPS budget presentation 4:30 PM; PTA AI discussion 6:30–7:30 PM",
     "🎁 Fri Dec 18: optional Holiday Giving signup and MCPS AI comment deadline",
@@ -36,25 +33,28 @@
     "🏫 Dec 23: early release",
     "❄️ Dec 24–Jan 1: winter break, no school",
     "🏛️ Jan 8, 2027: Grade 2 field trip; bag lunch and walking shoes",
-    "🏕️ Jan 8: optional Kids After Hours early-bird deadline"
+    "🏕️ Jan 8: optional Kids After Hours early-bird deadline",
+    "🗣️ Jan 11–14, 2027: optional MCPS school study Round 3 sessions",
+    "🎨 Jan 26, 2027: optional Together We're Better artwork contest deadline"
   ],
   "parentAction": "Review lunch balances, check homework, and confirm remaining forms privately.",
   "status": [
-    "Transportation: No new disruption identified Dec 9.",
-    "Lunch: Dec 9 alerts repeat outstanding balances; review privately.",
+    "Transportation: No new disruption identified in reviewed messages Dec 10.",
+    "Lunch: Dec 10 current and prior-year alerts request prompt payment; review privately.",
     "Forms: Grade 2 trip permission and payment due Dec 21; completion unconfirmed."
   ],
   "parentActions": [
     {
       "title": "Priority follow-ups",
       "items": [
-        "Review current and prior-year cafeteria invoices privately; Dec 9 notices request prompt payment.",
-        "Support tomorrow's assessments with sleep and breakfast; check both homework folders.",
+        "Review current and prior-year cafeteria invoices privately; Dec 10 alerts request prompt payment.",
+        "Check both homework folders and finish any outstanding weekly assignments.",
         "Review Abi's CogAT letter and return signed report-card envelope; check both report cards.",
         "Follow up on Raphi's teacher conference and ParentVUE signature; completion not verified.",
         "Seasonal reminder: follow school illness guidance before returning to class.",
         "Ask Grade 4 teacher whether testing applies.",
-        "Return Grade 2 trip permission and complete payment by Dec 21; both unconfirmed."
+        "Return Grade 2 trip permission and complete payment by Dec 21; both unconfirmed.",
+        "Update ParentSquare mobile app by Dec 14; required for mobile users."
       ]
     },
     {
@@ -64,7 +64,8 @@
         "Raphi's soccer statuses: MSI indoor waitlisted, MSA registration unconfirmed, MSI Gold evaluation not verified, Bethesda placement/payment pending, SAM enrollment/payment unconfirmed.",
         "Dec 11 Federal Impact Aid survey only if federally connected; optional Dec 18 holiday giving and Jan 8 Kids After Hours registration.",
         "Jan 8 trip: bring bag lunch and comfortable shoes; contact teacher if interested in chaperoning (training required).",
-        "Optional winter soccer camps Dec 28–31; enrollment not confirmed."
+        "Optional winter soccer camps Dec 28–31; enrollment not confirmed.",
+        "Optional MCPS school study feedback due Dec 13; Round 3 sessions Jan 11–14."
       ]
     }
   ]
