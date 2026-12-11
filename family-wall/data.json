@@ -1,31 +1,31 @@
 {
-  "revision": 61,
+  "revision": 62,
   "priority": "important",
-  "date": "Thursday • December 10",
-  "updated": "Dec 10, 2026 • school messages reviewed",
+  "date": "Friday • December 11",
+  "updated": "Dec 11, 2026 • school messages reviewed",
   "abiTonight": [
     "📖 Read 20 minutes",
-    "📚 Check folder and finish any outstanding weekly math pages"
+    "📚 No scheduled math homework tonight; finish outstanding weekly pages by Monday"
   ],
   "abiNext": [
-    "📚 Fri Dec 11: no scheduled math homework; weekly pages due Mon Dec 14",
+    "📚 Mon Dec 14: weekly math pages due",
     "➗ Dec 14–18: Lessons 8–12, pp. 85–94, one lesson per day"
   ],
   "raphiTonight": [
-    "📖 Read 20 minutes; check homework folder"
+    "📖 Read 20 minutes; no scheduled math homework tonight",
+    "📚 Prepare for Monday; get enough sleep"
   ],
   "raphiNext": [
-    "📚 Fri Dec 11: no scheduled math homework",
     "➗ Mon Dec 14: Lesson 8, pp. 91–92 due",
-    "📖 Daily reading"
+    "🧠 Dec 14–16: Grade 4 CogAT — verbal, quantitative, nonverbal"
   ],
   "family": [
-    "🗣️ Thu Dec 10: optional MCPS final Round 2 meeting, virtual 6–7 PM or in person 6:30–8:30 PM",
     "📋 Fri Dec 11: Federal Impact Aid Survey if applicable",
     "🎭 Dec 11–12, 7 PM: optional Tilden theater",
+    "📚 Sat Dec 12, 9 AM–1 PM: optional Walter Johnson used-book donation collection",
     "📋 Sun Dec 13: optional MCPS school study feedback closes",
     "📱 Mon Dec 14: update ParentSquare mobile app",
-    "🧠 Dec 14–16: Grade 4 CogAT; individual participation unconfirmed",
+    "🧠 Dec 14–16: Grade 4 CogAT (verbal Mon, quantitative Tue, nonverbal Wed)",
     "🗣️ Wed Dec 16: MCPS budget presentation 4:30 PM; PTA AI discussion 6:30–7:30 PM",
     "🎁 Fri Dec 18: optional Holiday Giving signup and MCPS AI comment deadline",
     "🛡️ December: Personal Body Safety lessons (no form requested)",
@@ -39,20 +39,20 @@
   ],
   "parentAction": "Review lunch balances, check homework, and confirm remaining forms privately.",
   "status": [
-    "Transportation: No new disruption identified in reviewed messages Dec 10.",
-    "Lunch: Dec 10 current and prior-year alerts request prompt payment; review privately.",
+    "Transportation: No new disruption identified in reviewed messages Dec 11.",
+    "Lunch: Dec 11 current-year alerts request prompt payment; prior-year notices last confirmed Dec 10. Review privately.",
     "Forms: Grade 2 trip permission and payment due Dec 21; completion unconfirmed."
   ],
   "parentActions": [
     {
       "title": "Priority follow-ups",
       "items": [
-        "Review current and prior-year cafeteria invoices privately; Dec 10 alerts request prompt payment.",
+        "Review cafeteria invoices privately; current-year alerts Dec 11, prior-year alerts Dec 10.",
         "Check both homework folders and finish any outstanding weekly assignments.",
         "Review Abi's CogAT letter and return signed report-card envelope; check both report cards.",
         "Follow up on Raphi's teacher conference and ParentVUE signature; completion not verified.",
         "Seasonal reminder: follow school illness guidance before returning to class.",
-        "Ask Grade 4 teacher whether testing applies.",
+        "Prepare for Grade 4 CogAT Dec 14–16: sleep and punctual arrival; confirm individual exceptions with teacher if needed.",
         "Return Grade 2 trip permission and complete payment by Dec 21; both unconfirmed.",
         "Update ParentSquare mobile app by Dec 14; required for mobile users."
       ]
