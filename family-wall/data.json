@@ -1,15 +1,18 @@
 {
-  "revision": 67,
+  "revision": 68,
   "priority": "important",
-  "date": "Saturday • December 19",
-  "updated": "Dec 19, 2026 • school messages reviewed",
+  "date": "Sunday • December 20",
+  "updated": "Dec 20, 2026 • school messages reviewed",
   "abiTonight": [
     "📖 Read 20 minutes",
     "📝 Practice spelling for Monday"
   ],
   "abiNext": [
-    "📝 Dec 21: spelling packet and test",
-    "➗ Dec 22: Lesson 13, pp. 95–96"
+    "📝 Dec 21: spelling packet and test; no math",
+    "➗ Dec 22: Lesson 13, pp. 95–96",
+    "Dec 23: no math homework",
+    "➗ Jan 4: Unit 3 Lesson 14; Jan 5: Lesson 15",
+    "Jan 6–7: no homework; Jan 8: Unit 4 Lesson 1"
   ],
   "raphiTonight": [
     "📖 Read 20 minutes",
@@ -20,7 +23,6 @@
     "🐝 Jan 15: optional Grade 4 spelling bee pretest; register and study grade-level list"
   ],
   "family": [
-    "⚽ Dec 19: optional indoor soccer registration deadline",
     "🛡️ December: Personal Body Safety lessons (no form requested)",
     "📝 Dec 21: Grade 2 spelling test and packet due",
     "📋 Dec 21: Grade 2 trip permission due; fee paid",
@@ -54,7 +56,7 @@
         "Grade 4 CogAT testing window ended; individual participation not verified.",
         "Return Grade 2 trip permission by Dec 21; fee paid Dec 18, permission unconfirmed.",
         "ParentSquare update deadline passed Dec 14; confirm completion.",
-        "Optional indoor soccer spot offered; register by end of Dec 19 if desired; enrollment not confirmed.",
+        "Optional indoor soccer registration deadline passed Dec 19; enrollment unconfirmed; check availability if still interested.",
         "Review field-trip volunteer requirements privately; confirmation and training certificate requested."
       ]
     },
@@ -62,13 +64,14 @@
       "title": "Confirm when possible",
       "items": [
         "Abi's past trip permission and attendance remain unverified; Zoo trip fee reported paid, not proof of signed permission.",
-        "Raphi's soccer statuses: MSI indoor spot offered, registration due Dec 19, MSA registration unconfirmed, MSI Gold evaluation not verified, Bethesda placement/payment pending, SAM enrollment/payment unconfirmed.",
+        "Raphi's soccer statuses: MSI indoor spot offered, deadline passed Dec 19; enrollment unconfirmed, MSA registration unconfirmed, MSI Gold evaluation not verified, Bethesda placement/payment pending, SAM enrollment/payment unconfirmed.",
         "Federal Impact Aid survey deadline passed Dec 11; follow up if applicable and incomplete. Optional Jan 8 Camp KAH early-bird registration.",
         "Jan 8 trip: bring bag lunch and comfortable shoes; confirm volunteer requirements privately.",
         "Optional winter soccer camps Dec 28–31 and pick-up sessions Dec 23–29; enrollment not confirmed.",
         "Optional MCPS school study Round 3 sessions Jan 11–14.",
         "Optional spelling bee: register and study Grade 4 list; pretest Jan 15. Final date needs clarification.",
-        "Optional summer Explorers, Adventure, Science and Skate camps; early-bird deadline Jan 8."
+        "Optional summer Explorers, Adventure, Science and Skate camps; early-bird deadline Jan 8.",
+        "Optional summer soccer camp discount: 15% early-bird offer through March 15; enrollment unconfirmed."
       ]
     }
   ]
