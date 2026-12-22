@@ -47,3 +47,19 @@ The static file `family-school-wall/index.html` is committed to the `main` branc
 https://kaluzy.github.io/WebKaluzy/family-school-wall/
 
 The GitHub commit was verified; GitHub Pages publication and browser rendering should still be tested from a signed-out device.
+
+## v2.1 — Futuristic Studio redesign (December 21, 2026)
+
+The preview frontend was rebuilt with a glass/bento interface inspired by the best parts of Gemini's SchoolPulse v5, without copying the insecure parent backend. It includes:
+
+- Three themes: Daylight, Aura, Obsidian (theme cycling in the header)
+- Responsive five-tab navigation: Overview, Abi, Raphi, Play & Learn, Resources
+- Individual student mission checklists, animated progress indicators, and locally earned stars
+- Individual reading logs; 15/20-minute focus timers
+- Interactive Winter Bingo, flip flashcards, and a four-question practice challenge
+- A browser search/command panel (press / on desktop)
+- Direct links to Abi's existing GitHub Pages homework worksheets, the Gold Bus dashboard, and the untouched original Family Wall
+
+**Validation:** Chromium headless smoke test against local HTML passed: both student cards, Abi task completion, 25 Bingo cells, Bingo selection, flashcard flip, theme change, and 390px mobile viewport without horizontal overflow. The console reported no JavaScript page errors. The browser's isolated `about:blank` test context restricts localStorage, so local-save behavior needs to be confirmed at the actual GitHub Pages origin. The GitHub file and commit are verified; external/public URL availability could not be independently confirmed.
+
+**Not implemented:** Cloud database writes, authenticated parent view, background notifications, automatic daily email-to-homework import, cross-device data sync. All school dates in this preview are snapshots and should be checked against teacher and MCPS notices. Do not interpret this as a complete migration of the Gemini v5 backend.
