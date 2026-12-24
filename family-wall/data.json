@@ -1,22 +1,19 @@
 {
-  "revision": 70,
-  "priority": "important",
-  "date": "Tuesday • December 22",
-  "updated": "Dec 22, 2026 • school messages reviewed",
+  "revision": 71,
+  "priority": "normal",
+  "date": "Thursday • December 24",
+  "updated": "Dec 24, 2026 • school messages reviewed",
   "abiTonight": [
-    "📖 Read 20 minutes",
-    "➗ Lesson 13, pp. 95–96; check completion",
-    "🎒 Check homework folder"
+    "❄️ Winter break — enjoy your holiday",
+    "📖 Read for fun"
   ],
   "abiNext": [
-    "Dec 23: no math homework",
     "➗ Jan 4: Unit 3 Lesson 14; Jan 5: Lesson 15",
     "Jan 6–7: no homework; Jan 8: Unit 4 Lesson 1"
   ],
   "raphiTonight": [
-    "📖 Read 20 minutes",
-    "➗ Lesson 13, pp. 101–102, due Dec 23",
-    "🎒 Check homework folder"
+    "❄️ Winter break — enjoy your holiday",
+    "📖 Read for fun"
   ],
   "raphiNext": [
     "Jan 4–5: no math homework",
@@ -25,8 +22,6 @@
     "🐝 Jan 15: optional Grade 4 spelling bee pretest; register and study grade-level list"
   ],
   "family": [
-    "🛡️ December: Personal Body Safety lessons (no form requested)",
-    "🏫 Dec 23: early release at 1:20 PM; no recess",
     "❄️ Dec 24–Jan 1: winter break, no school",
     "🏫 Jan 4, 2027: school resumes",
     "🏛️ Jan 8, 2027: Grade 2 field trip; bag lunch and walking shoes",
@@ -37,19 +32,20 @@
     "🐝 Jan 15: optional Grade 3–4 spelling bee pretest",
     "🏫 Jan 18: no school",
     "🏫 Jan 25: no school",
-    "🏕️ Jan 19, 2027: county resident summer camp registration opens at 6:30 AM"
+    "🏕️ Jan 19, 2027: county resident summer camp registration opens at 6:30 AM",
+    "🎨 Winter after-school enrichment registration open; most classes start mid-January"
   ],
   "parentAction": "Review lunch balances, check homework, and confirm remaining forms privately.",
   "status": [
-    "Transportation: Dec 22 bus delay reported; check ParentSquare privately for updates. Early release Dec 23.",
-    "Lunch: Balance alerts Dec 22; review privately.",
+    "Transportation: Winter break; regular school schedule resumes Jan 4.",
+    "Lunch: Latest specific balance alerts Dec 23; review privately.",
     "Forms: Grade 2 trip fee paid Dec 18; signed permission unconfirmed."
   ],
   "parentActions": [
     {
       "title": "Priority follow-ups",
       "items": [
-        "Review cafeteria invoices and purchase history privately; current-year alerts Dec 22, prior-year alerts Dec 17.",
+        "Review cafeteria invoices and purchase history privately; current-year alerts Dec 23, prior-year alerts Dec 17.",
         "Check both homework folders and finish any outstanding weekly assignments.",
         "Review Abi's CogAT letter and return signed report-card envelope; check both report cards.",
         "Follow up on Raphi's teacher conference and ParentVUE signature; completion not verified.",
@@ -74,7 +70,8 @@
         "Optional summer Explorers, Adventure, Science and Skate camps; early-bird deadline Jan 8.",
         "Optional summer soccer camp discount: 15% early-bird offer through March 15; enrollment unconfirmed.",
         "Optional free K–2 girls winter soccer league announced Dec 21; check details and availability; enrollment unconfirmed.",
-        "Optional county summer camps: resident registration Jan 19 at 6:30 AM; select Parks camps offer early-bird discount through Apr 2."
+        "Optional county summer camps: resident registration Jan 19 at 6:30 AM; select Parks camps offer early-bird discount through Apr 2.",
+        "Optional winter after-school enrichment: registration open; review classes at schools.kiddo.us/s/farmland-md."
       ]
     }
   ]
