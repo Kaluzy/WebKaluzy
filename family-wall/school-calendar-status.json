@@ -1,12 +1,8 @@
 {
   "source": "https://ww2.montgomeryschoolsmd.org/calendar/download.aspx?file=MCPS_SchoolYearCalendar_Subscription",
-  "fetched_at": "2026-12-23T20:34:48-05:00",
+  "fetched_at": "2026-12-24T16:14:24-05:00",
   "calendar_health": "official_calendar_verified",
   "days": {
-    "2026-12-23": {
-      "category": "early_release",
-      "event": "Early release day for students"
-    },
     "2026-12-24": {
       "category": "closed",
       "event": "Winter Break Holiday\u2014Schools and offices closed"
