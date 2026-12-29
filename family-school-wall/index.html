@@ -136,12 +136,16 @@ function smartMissions(kid){
  if(!Array.isArray(selected)||selected.length!==3){
    const ordinal=Number(day.replace(/-/g,''));
    const rank=bank.map((row,i)=>({i,weight:recentSkill(kid,row[0]).rate*2+((ordinal+i*11)%13)/13})).sort((a,b)=>a.weight-b.weight);
-   selected=rank.slice(0,3).map(x=>x.i);
+   selected=rank.slice(0,3).map(x=>{
+     const p=recentSkill(kid,bank[x.i][0]);
+     return {index:x.i,level:p.count>=5&&p.rate>=.8?2:p.count>=2&&p.rate>=.65?1:0}
+   });
    state.assignments={[key]:selected};save();
  }
- return selected.map(idx=>{
+ return selected.map(entry=>{
+   const idx=typeof entry==='number'?entry:entry.index;
    const [skill,...levels]=bank[idx],p=recentSkill(kid,skill);
-   const level=p.count>=5&&p.rate>=.8?2:p.count>=2&&p.rate>=.65?1:0;
+   const level=typeof entry==='number'?(p.count>=5&&p.rate>=.8?2:p.count>=2&&p.rate>=.65?1:0):entry.level;
    return {id:'rotate-'+kid+'-'+day+'-'+skill,kid,skill,title:levels[level],detail:'Fresh learning mission · level '+(level+1)+' · optional, not school homework',xp:2+level};
  })
 }
@@ -161,6 +165,35 @@ function shuffle(values){const a=values.slice();for(let i=a.length-1;i>0;i--){co
 function mixTiles(word){const letters=Array.from(word);let a=shuffle(letters);if(a.join('')===word&&letters.length>1){let j=letters.findIndex(x=>x!==letters[0]);if(j>0)[a[0],a[j]]=[a[j],a[0]]}return a}
 function gameNode(tag,textValue='',cls=''){const n=document.createElement(tag);if(textValue)n.textContent=textValue;if(cls)n.className=cls;return n}
 function gameButton(textValue,handler,cls='btn',disabled=false){const b=gameNode('button',textValue,cls);b.type='button';b.disabled=disabled;b.addEventListener('click',handler);return b}
+
+// New challenge questions extend the existing playground without resetting badges.
+ARCADE.abi.math.questions.push(
+  ['36 + 28 = ?',['64','54','74'],0,'36 + 20 + 8 = 64.'],
+  ['A ribbon is 42 cm long and 17 cm is cut away. How much is left?',['35 cm','25 cm','59 cm'],1,'42 − 17 = 25.'],
+  ['What is 9 tens and 6 ones?',['69','96','906'],1,'Nine tens is 90.'],
+  ['Three quarters and one dime are worth?',['85¢','75¢','60¢'],0,'75 + 10 = 85.'],
+  ['Five groups of 3 make?',['8','15','53'],1,'3 + 3 + 3 + 3 + 3 = 15.'],
+  ['A book is 23 cm wide and another is 14 cm. Difference?',['37 cm','9 cm','7 cm'],1,'23 − 14 = 9.']
+);
+ARCADE.raphi.math.questions.push(
+  ['What is 3 × 40 + 25?',['145','125','325'],0,'120 + 25 = 145.'],
+  ['Round 485,710 to the nearest ten thousand.',['480,000','490,000','500,000'],1,'The thousands digit is 5, so round up.'],
+  ['What is 1/4 + 2/4?',['3/8','3/4','1/2'],1,'Add the numerators when denominators match.'],
+  ['Write 607,024 in expanded form.',['600,000 + 7,000 + 20 + 4','600,000 + 700 + 24','60,000 + 7,000 + 24'],0,'Break each nonzero place value apart.'],
+  ['Which number is greater?',['905,403','950,034','905,430'],1,'950,034 has 5 ten-thousands.'],
+  ['A team scores 28, 17 and 35 points. Total?',['70','80','90'],1,'28 + 17 + 35 = 80.']
+);
+ARCADE.abi.build.puzzles.push(
+  ['A house made from snow','IGLOO','Listen for each syllable.'],
+  ['A word that means very courageous','BRAVE','Silent E helps A say its name.'],
+  ['A tool for measuring length','RULER','Start with the R sound.']
+);
+ARCADE.raphi.build.puzzles.push(
+  ['A person who makes a new device','INVENTOR','An inventor designs new ideas.'],
+  ['A way to compare numbers','ESTIMATE','Think of an approximate value.'],
+  ['A device that moves something','MACHINE','Machines make work easier.']
+);
+
 function gameRound(kid,type){const source=ARCADE[kid][type],g={type,finished:false,step:0,score:0,wrong:false,done:false,feedback:'',selected:[],attempts:0};if(type==='memory'){const pairs=shuffle(source.pairs.map((_,i)=>i)).slice(0,4);g.deck=shuffle(pairs.flatMap(i=>[{pair:i,side:0,label:source.pairs[i][0]},{pair:i,side:1,label:source.pairs[i][1]}]));g.matched=[];g.open=[];g.moves=0;g.feedback='Turn over two cards to find a pair.'}else{const pool=type==='math'?source.questions:source.puzzles;g.order=shuffle(pool.map((_,i)=>i)).slice(0,5);prepareStep(kid,g)}return g}
 function prepareStep(kid,g){const entry=g.type==='math'?ARCADE[kid].math.questions[g.order[g.step]]:ARCADE[kid].build.puzzles[g.order[g.step]];g.wrong=false;g.done=false;g.selected=[];g.missed=[];g.feedback='';g.choices=g.type==='math'?shuffle(entry[1].map((_,i)=>i)):mixTiles(entry[1]);}
 function openGame(kid,type,force=false){if(!KIDS.includes(kid)||!GAME_TYPES.includes(type))return;if(force||!sessions[kid][type])sessions[kid][type]=gameRound(kid,type);activeGame[kid]=type;updateArcade(kid);renderGame(kid);$(kid+'GameArea').scrollIntoView({block:'nearest',behavior:reducedMotion()?'auto':'smooth'});$(kid+'GameTitle').focus({preventScroll:true})}
@@ -221,9 +254,10 @@ function lines(host,items){host.replaceChildren();for(const item of items){const
 function calendar(){const day=easternDay();$('calendarRange').textContent='Reviewed '+calendarReviewed;lines($('calendarEvents'),schedule.filter(x=>x[0]>=day).map(x=>x[0]+' · '+x[1]));if(!$('calendarEvents').children.length)lines($('calendarEvents'),['No upcoming dates in this snapshot. Check MCPS.']);}
 const fallbackAnnouncements=[{"title":"✍️ My Dream For The World","detail":"Optional school-wide MLK Jr. poetry contest. Write about kindness, peace, equality or inclusion. Type your poem, add your name, grade and teacher, and turn it in at the main office by Jan 11.","url":"https://www.parentsquare.com/feeds/101033984","label":"School notice","expires":"2027-01-11"},{"title":"🎨 Winter enrichment","detail":"Optional after-school classes; most begin in mid-January.","url":"https://schools.kiddo.us/s/farmland-md","label":"Browse classes","expires":"2027-01-31"},{"title":"🐝 Spelling bee","detail":"Optional Grade 3–4 pretest on Jan 15 during recess. Study the correct grade-level word list.","url":"https://forms.gle/PHmuzN13kuuzkZch7","label":"Register","expires":"2027-01-15"}];function renderSchoolAnnouncements(items){const host=$('schoolAnnouncements');host.replaceChildren();for(const item of items){if(!item||typeof item.title!=='string'||typeof item.detail!=='string'||(item.expires&&item.expires<easternDay()))continue;const row=document.createElement('div');row.className='dailyline';const title=document.createElement('b'),body=document.createElement('p');title.textContent=item.title;body.textContent=item.detail;row.append(title,body);try{const url=new URL(item.url);if(url.protocol==='https:'&&['www.parentsquare.com','schools.kiddo.us','forms.gle'].includes(url.hostname)){const link=document.createElement('a');link.className='btn';link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent=String(item.label||'Learn more')+' ↗';row.append(link)}}catch(e){}host.append(row)}if(!host.children.length)lines(host,['No current optional notices.']);}
 let feedCache=null,feedInFlight=false,latestAnnouncements=fallbackAnnouncements;
+try{const saved=JSON.parse(localStorage.getItem('schoolpulse-public-school-feed')||'null');if(saved&&Array.isArray(saved.abiTonight)&&Array.isArray(saved.raphiTonight))feedCache=saved}catch(_){};
 function cleanTextArray(v){return Array.isArray(v)?v.filter(x=>typeof x==='string').slice(0,25):[]}
 function showSchoolFeed(d,offline=false){const reviewed=String(d.updated||d.date||'Update date unavailable');const dateMatch=reviewed.match(/^([A-Za-z]+ \d{1,2}, \d{4})/);let feedDay='';if(dateMatch){const t=Date.parse(dateMatch[1]+' 12:00:00 GMT');if(Number.isFinite(t))feedDay=new Date(t).toISOString().slice(0,10)}$('feedState').textContent=offline?'School feed · last good copy':'School feed loaded';$('feedDate').textContent=reviewed+(offline?' · refresh failed':feedDay&&feedDay!==easternDay()?' · previous review':'');if(Array.isArray(d.schoolCalendar)&&d.schoolCalendar.every(x=>Array.isArray(x)&&x.length===2&&/^\d{4}-\d{2}-\d{2}$/.test(x[0])&&typeof x[1]==='string')){schedule=d.schoolCalendar.slice(0,100).sort((a,b)=>a[0].localeCompare(b[0]));calendarReviewed=reviewed.split(' • ')[0];calendar();updateClock()}latestAnnouncements=Array.isArray(d.schoolAnnouncements)?d.schoolAnnouncements:fallbackAnnouncements;renderSchoolAnnouncements(latestAnnouncements);for(const kid of KIDS){const today=cleanTextArray(d[kid+'Tonight']),next=cleanTextArray(d[kid+'Next']);const items=[feedDay===easternDay()?'Latest reviewed assignments':'Assignments from '+(dateMatch?.[1]||'latest review')+' · confirm current work',...today,'Coming up',...next];lines($(kid+'School'),items);lines($(kid+'SchoolDetail'),items)}}
-async function loadSchool(){if(feedInFlight)return;feedInFlight=true;const button=$('refreshFeed');button.disabled=true;const ctrl=new AbortController(),timeout=setTimeout(()=>ctrl.abort(),8000);try{const response=await fetch('../family-wall/data.json',{cache:'no-store',signal:ctrl.signal});if(!response.ok)throw Error('Unavailable');const d=await response.json();if(!d||!Array.isArray(d.abiTonight)||!Array.isArray(d.raphiTonight))throw Error('Invalid feed');feedCache=d;showSchoolFeed(d)}catch(e){if(feedCache)showSchoolFeed(feedCache,true);else{$('feedState').textContent='Feed unavailable';$('feedDate').textContent='Open original Family Wall to verify assignments.';for(const kid of KIDS){const note=['School updates unavailable. Practice missions are optional.'];lines($(kid+'School'),note);lines($(kid+'SchoolDetail'),note)}}}finally{clearTimeout(timeout);feedInFlight=false;button.disabled=false}}
+async function loadSchool(){if(feedInFlight)return;feedInFlight=true;const button=$('refreshFeed');button.disabled=true;const ctrl=new AbortController(),timeout=setTimeout(()=>ctrl.abort(),8000);try{const response=await fetch('../family-wall/data.json',{cache:'no-store',signal:ctrl.signal});if(!response.ok)throw Error('Unavailable');const d=await response.json();if(!d||!Array.isArray(d.abiTonight)||!Array.isArray(d.raphiTonight))throw Error('Invalid feed');feedCache=d;try{localStorage.setItem('schoolpulse-public-school-feed',JSON.stringify(d))}catch(_){}showSchoolFeed(d)}catch(e){if(feedCache)showSchoolFeed(feedCache,true);else{$('feedState').textContent='Feed unavailable';$('feedDate').textContent='Open original Family Wall to verify assignments.';for(const kid of KIDS){const note=['School updates unavailable. Practice missions are optional.'];lines($(kid+'School'),note);lines($(kid+'SchoolDetail'),note)}}}finally{clearTimeout(timeout);feedInFlight=false;button.disabled=false}}
 async function loadOfficialCalendar(){const ctrl=new AbortController(),timeout=setTimeout(()=>ctrl.abort(),8000);try{const r=await fetch('../family-wall/school-calendar-status.json',{cache:'no-store',signal:ctrl.signal});if(!r.ok)return;const j=await r.json();if(j?.calendar_health!=='official_calendar_verified'||!j.days||typeof j.days!=='object')return;const valid={};for(const [day,v] of Object.entries(j.days)){if(/^\d{4}-\d{2}-\d{2}$/.test(day)&&v&&['closed','early_release'].includes(v.category))valid[day]=v}const wasClosed=isKnownNonSchoolDay();officialDays=valid;updateClock();if(wasClosed!==isKnownNonSchoolDay())renderTasks()}catch(e){}finally{clearTimeout(timeout)}}
 
 $('refreshFeed').addEventListener('click',()=>{loadSchool();loadOfficialCalendar()});$('exportProgress').addEventListener('click',()=>{const blob=new Blob([JSON.stringify({version:3,exported:easternDay(),progress:{day:state.day,done:state.done,custom:state.custom,reading:state.reading,personal:state.personal,history:state.history,assignments:state.assignments}},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='schoolpulse-progress-'+easternDay()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
