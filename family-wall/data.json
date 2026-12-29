@@ -1,11 +1,11 @@
 {
-  "revision": 74,
+  "revision": 75,
   "priority": "normal",
-  "date": "Monday • December 28",
-  "updated": "Dec 28, 2026 • school and activity messages reviewed",
+  "date": "Tuesday • December 29",
+  "updated": "Dec 29, 2026 • fresh learning missions and parent guidance",
   "abiTonight": [
-    "❄️ Winter break — no required schoolwork today",
-    "📖 Optional: read a book for fun or practice a few measurement problems"
+    "❄️ Winter break: no required schoolwork today",
+    "🎮 Try today's three fresh SchoolPulse practice missions or choose a playground game; optional and separate from school homework"
   ],
   "abiNext": [
     "Jan 4: Unit 3 Lesson 14 • Jan 5: Unit 3 Lesson 15",
@@ -15,8 +15,8 @@
     "Jan 8 field trip: bring a bag lunch and comfortable walking shoes."
   ],
   "raphiTonight": [
-    "❄️ Winter break — no required schoolwork today",
-    "📖 Optional: read for fun or try an invention challenge"
+    "❄️ Winter break: no required schoolwork today",
+    "🎮 Pick today's SchoolPulse challenge, a new game round, or a reading session; optional and separate from school homework"
   ],
   "raphiNext": [
     "Jan 4–5: no math homework",
@@ -45,7 +45,7 @@
   "parentAction": "Review school-account balances and any outstanding forms privately; check upcoming optional activities.",
   "status": [
     "Transportation: Winter break through Jan 1; no regular bus service. School resumes Jan 4.",
-    "Lunch: Refill reminders received through Dec 28; no newer itemized purchase data in email. Review securely in MySchoolBucks.",
+    "Lunch: Dec 29 generic MySchoolBucks refill reminder contained no updated amount; check privately for charges or payments.",
     "Forms: Field-trip fee paid; permission paperwork remains unconfirmed."
   ],
   "parentActions": [
@@ -56,7 +56,8 @@
         "Check both homework folders and any outstanding weekly assignments; follow the January teacher schedules.",
         "Grade 2 museum trip fee paid; confirm permission form and any volunteer requirements privately; pack bag lunch and walking shoes Jan 8.",
         "Follow up on any outstanding report-card envelopes, CogAT letters, conference items and school forms privately.",
-        "Winter indoor soccer payment confirmed; check the team app for start date and equipment."
+        "Winter indoor soccer payment confirmed; check the team app for start date and equipment.",
+        "SchoolPulse now tracks each child's daily missions, games and reading in a private on-device database; export a progress backup before switching tablets."
       ]
     },
     {
