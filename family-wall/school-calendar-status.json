@@ -1,12 +1,8 @@
 {
   "source": "https://ww2.montgomeryschoolsmd.org/calendar/download.aspx?file=MCPS_SchoolYearCalendar_Subscription",
-  "fetched_at": "2026-12-31T21:19:04-05:00",
+  "fetched_at": "2027-01-01T17:05:54-05:00",
   "calendar_health": "official_calendar_verified",
   "days": {
-    "2026-12-31": {
-      "category": "closed",
-      "event": "Systemwide Closure\u2014Schools and offices closed"
-    },
     "2027-01-01": {
       "category": "closed",
       "event": "New Year's Day\u2014Schools and offices closed"
